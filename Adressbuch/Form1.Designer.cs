@@ -151,7 +151,6 @@ partial class Form1
         label4.Size = new Size(46, 20);
         label4.TabIndex = 8;
         label4.Text = "Email";
-        label4.Click += label4_Click;
         // 
         // txtEmail
         // 
