@@ -37,8 +37,7 @@
         Console.WriteLine("\n");
     }
 
-
-    if (auswahl == "2")
+    else if (auswahl == "2")
     {
         Console.Clear();
         Console.WriteLine("Kontaktliste:");
@@ -70,7 +69,7 @@
         }
     }
 
-    if (auswahl == "3")
+    else if (auswahl == "3")
     {
         Console.Clear();
         Console.WriteLine("Kontakt löschen:");
@@ -123,23 +122,30 @@
     }
 
 
-    if (auswahl == "4")
+    else if (auswahl == "4")
     {
         Console.Clear();
         Console.WriteLine("Kontakt bearbeiten:");
     }
 
-    if (auswahl == "5")
+    else if (auswahl == "5")
     {
         Console.Clear();
         Console.WriteLine("Programm wird beendet.");
         break;      //beendet das porgram
     }
 
-    if (auswahl != "1" && auswahl != "2" && auswahl != "3" && auswahl != "4")
+    else
     {
         Console.Clear();
         Console.WriteLine("Ungültige Auswahl. Bitte erneut versuchen.");
         Console.WriteLine("\n");
     }
+
+    // if (auswahl != "1" && auswahl != "2" && auswahl != "3" && auswahl != "4")
+    //{
+        //Console.Clear();
+        //Console.WriteLine("Ungültige Auswahl. Bitte erneut versuchen.");
+        //Console.WriteLine("\n");
+    //}
 }
