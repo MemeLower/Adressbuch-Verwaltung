@@ -93,8 +93,15 @@
                 nummer++;
             }
             Console.WriteLine("\n");
+            Console.WriteLine("0 - Zurück zum Hauptmenü");
             Console.WriteLine("Welchen Kontakt löschen?");
             string eingabe = Console.ReadLine();        //usereingabe welche zeile gelöscht werden soll
+
+            if (eingabe == "0")
+            {
+                continue;       //überspringt, bzw geht zurück zum "menü"
+            }
+
             if (int.TryParse(eingabe, out int nummerZumLoeschen)     //wandelt die eingabe in eine zahl, bzw versucht es und speichert es als int   
                 && nummerZumLoeschen >= 1       //zahl muss größer gleich als 1 sein
                 && nummerZumLoeschen <= kontakte.Length)        //zahl muss innerhalb der gesamt zeilen länge der datei sein
