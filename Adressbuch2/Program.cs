@@ -3,8 +3,8 @@
     Console.WriteLine("1. Neuen Kontakt hinzufügen");
     Console.WriteLine("2. Kontaktliste anzeigen");
     Console.WriteLine("3. Kontakt löschen");
-    Console.WriteLine("4. Kontakt bearbeiten");
-    Console.WriteLine("5. Beenden"); 
+    //Console.WriteLine("4. Kontakt bearbeiten");
+    Console.WriteLine("4. Beenden"); 
     Console.WriteLine("\n");
     string auswahl = Console.ReadLine();
     Console.WriteLine("Ihre Auswahl: " + auswahl);
@@ -129,13 +129,13 @@
     }
 
 
-    else if (auswahl == "4")
-    {
-        Console.Clear();
-        Console.WriteLine("Kontakt bearbeiten:");
-    }
+    //else if (auswahl == "4")
+    //{
+     //   Console.Clear();
+     //   Console.WriteLine("Kontakt bearbeiten:");
+    //}
 
-    else if (auswahl == "5")
+    else if (auswahl == "4")
     {
         Console.Clear();
         Console.WriteLine("Programm wird beendet.");
